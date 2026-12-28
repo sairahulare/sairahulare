@@ -1,16 +1,14 @@
-### Hi there 👋
+# Sai Rahul Are
 
-<!--
-**sairahulare/sairahulare** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CompTIA Security+ certified, with a Master's in IT and a background as an
+application developer at IBM. Looking for SOC Analyst and Application
+Security roles.
 
-Here are some ideas to get you started:
+## Working on now
+- Bash script to count failed logins in Linux auth logs
+- Python script to compare job postings with my resume
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Splunk, ELK Stack, Wireshark, Nmap, Burp Suite, Linux, Windows, Python, Bash, SQL
+
+LinkedIn - https://www.linkedin.com/in/sairahulare/
